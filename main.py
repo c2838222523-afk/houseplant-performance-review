@@ -1,9 +1,12 @@
 import os
 
 LINE = (
-    "Performance review: you sometimes forget to water me and I do not get "
-    "enough sunlight, so please try harder next year."
+    "Exceeds expectations in apologies: watering came in quarterly floods, "
+    "light was 'under review,' two yellow leaves were reclassified as "
+    "autumn, and your absence logged as remote work. Verdict: PIP."
 )
+
+assert "\n" not in LINE and 1 <= len(LINE) <= 200, len(LINE)
 
 
 def main():
